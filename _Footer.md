@@ -10,7 +10,7 @@ In his youth, he worked briefly as a fashion model and was described in European
 
 == Noble Titles ==
 
-Di Cristofaro holds several hereditary titles, including:
+Signore Conte di Cristofaro holds several hereditary titles, including:
 
 Signore di Monteodorisio
 Conte della Scordia
