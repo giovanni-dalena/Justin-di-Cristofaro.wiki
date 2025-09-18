@@ -1,16 +1,64 @@
-<head> <meta name="msvalidate.01" content="45BE31382C76D3A9F6E995DA4D4AC4B4" /> <body>
+# Justin Narciso Fiamo de Reccia di Cristofaro
 
-![IMG_2197](https://github.com/user-attachments/assets/9a5581b5-d56b-48fe-afdf-19b543c36850)
+> ✅ **Verified Noble Status & Lineage**  
+> Full independent documentation of titles, heraldry, and ancestry:  
+> **[→ Verification & Recognition](https://github.com/giovanni-dalena/Justin-di-Cristofaro/wiki/Verification)**
 
---- README.md (current)
-+++ README.md (updated)
-@@ -1,6 +1,36 @@
-+
- # Justin-di-Cristofaro
- 
--**Justin Narciso Fiamo di Cristofaro di Catania** (born February 18, 1990) is an Italian-American nobleman, philanthropist, and mental health advocate. He is descended from the historic House de Cristofaro, with noble roots in the Molise and Sicilian regions of Italy. He holds multiple hereditary titles, documented in the *Libro d’Oro della Nobiltà Italiana* and verified by genealogical sources.
-+**Justin Narciso Fiamo de Reccia di Cristofaro** (b. February 18, 1990) is an Italian-American nobleman, philanthropist, and mental health advocate. He descends from the historic House de Reccia–Cristofaro, with noble roots in Molise (Monteodorisio) and Sicily (Scordia), and holds multiple hereditary titles documented in the *Libro d’Oro della Nobiltà Italiana*, Collegio Araldico, and the Corpo della Nobiltà Italiana.  
- 
+---
+
+## 🎩 Official Titles
+
+- **Sua Eccellenza Ducale, il Conte Palatino Justin Narciso Fiamo de Reccia di Cristofaro**  
+- Duca di Reccia • Marchese di Monteodorisio • Conte della Scordia • Conte di Piove di Sacco • Conte di Catanzaro  
+- Count Palatine (Comes Palatinus) of the Holy Roman Empire  
+- Barone di San Marzano sul Sarno • Barone di Casalnuovo d’Alena • Visconte di Motta San Giovanni  
+- Nobil Huomo di Venezia (Patrizio Veneto) • Cavaliere Ereditario del Regno di Sicilia  
+- Princeps Familiae de Cristofaro (Dynastic Head of House)
+
+---
+
+## 🏛 Verification & Recognition
+
+This profile is **not self-styled**. Titles, arms, and lineage are independently verified and recognized by:
+
+- *Libro d’Oro della Nobiltà Italiana* (Molise and Catania branches)  
+- *Collegio Araldico (Rome)* — heraldic blazon registration  
+- *Corpo della Nobiltà Italiana* — **Certificazione Nobiliare JDiCristofaro** (June 11, 2025)  
+- *Holy Roman Empire Association* — recognition of Count Palatine dignity by *jus sanguinis* (Soranzo dei Colli)  
+- *The Augustan Society, Inc.* — membership & pedigree verification  
+
+📄 **All primary documents, scans, and heraldic proofs are hosted here:**  
+[**→ Verification & Recognition Page**](https://github.com/giovanni-dalena/Justin-di-Cristofaro/wiki/Verification)
+
+---
+
+## 📜 About
+
+Justin Narciso Fiamo de Reccia di Cristofaro is an Italian-American aristocrat, philanthropist, and former model.  
+He is Head of the House de Cristofaro, heir to the senior House de Reccia, and a confirmed descendant of the Medici (cadet line).  
+Known for his melancholic elegance and introspective philanthropy, he bridges centuries of noble tradition with a modern public presence.
+
+---
+
+## 📷 Heraldry & Crests
+
+- **Molise Arms:** Azure, a fess Or supporting two doves argent respectant  
+- **Catania Arms:** Argent, a lion rampant gules crowned Or; in chief a cross pattée sable  
+- **Personal Crest:** Quartered shield, crowned helm, initials “JCN,” noble spider badge  
+
+For full heraldic dossier and Letters Patent scans, see the [Verification Page](https://github.com/giovanni-dalena/Justin-di-Cristofaro/wiki/Verification).
+
+---
+
+## 🌐 Social & Contact
+
+- Instagram: [@justin_de_c](https://www.instagram.com/justin_de_c/)  
+- X (Twitter): [@thejustindi](https://x.com/thejustindi)
+
+---
+
+_Last updated: {{date}}_
+
 -### Biography
 -Born in the United States, Justin’s ancestry traces to the de Cristofaro family of Monteodorisio (Molise) and Scordia (Catania). His nobility is recognized in the *Libro d’Oro*, heraldic registries, and genealogical archives. In his youth, he modeled briefly, earning the nickname “sorrowful in silk,” before turning to philanthropy and historic preservation.
 +### 📜 Biography  
