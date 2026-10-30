@@ -1,57 +1,28 @@
 <meta name="google-site-verification" content="63K9BnItLuZqNZ30Pafl3sIuck9v-LOv_5xiC-hxp88" /> 
 
-Justin Narciso Fiamo di Cristofaro di Catania
+Nobile Justin Narciso di Cristofaro dei Medici
 
-'''Justin Narciso Fiamo di Cristofaro di Catania''' (born February 18, 1990) is an Italian-American nobleman, philanthropist, and mental health advocate. He is descended from the historic House de Cristofaro, with noble roots in both the Molise and Sicilian regions of Italy. He holds multiple hereditary titles, documented in the ''Libro d’Oro della Nobiltà Italiana'' and verified by various genealogical sources.
+The History of the House of De Cristofaro
 
-== Biography ==
+The foundations of the lineage were established between the 11th and 14th centuries, originating as a patronymic devotion to Saint Christopher. By the 15th century, the family consolidated its elite status in Eboli, Salerno, where they constructed the fortified Palazzo Cristofaro. As urban patricians, the family held the rare right to maintain a consecrated private chapel within the palace walls—a property that also served as the adolescent home of the 17th-century global diplomat Matteo Ripa and is today preserved as an Italian national cultural monument.
 
-Justin di Cristofaro was born in the United States on February 18, 1990, to a family with historic Italian nobility. His ancestry traces back to the de Cristofaro family of Monteodorisio (Molise) and Scordia (Catania). His nobility is recognized in the ''Libro d’Oro della Nobiltà Italiana'', with further documentation provided by heraldic registries and genealogical archives.
+As the house expanded its territorial and civic influence into Abruzzi e Molise, the family was formally inscribed in the Registro delle Piazze Chiuse (Register of Closed Assemblies). This membership granted hereditary patrician status, ensuring a vital role in regional civic governance, legislative voting, and judicial administration. The physical anchor of this era was the Castello di Monteodorisio in Chieti, Abruzzo, a massive 11th-century fortress, alongside the neoclassical Palazzo Fanghella-De Cristofaro, which served as the operational headquarters for the family’s private archives and land revenues.
 
-In his youth, he worked briefly as a fashion model and was described in European fashion circles as "sorrowful in silk" for his melancholic elegance. He later withdrew from public life to focus on private philanthropy and historical preservation.
+The noble standing of the house was heavily reinforced through prominent dynastic alliances:
 
-== Noble Titles ==
+The House of Medici: On October 14, 1829, Lorenzo de Cristofaro married Donna Maria de’ Medici, a noble daughter of the historic Medici of Formicola cadet branch in Caserta. This alliance directly embedded the bloodline of the legendary patrons of the Italian Renaissance into the family tree.
 
-Signore Conte di Cristofaro holds several hereditary titles, including:
+The House de Florio: An alliance with this medieval dynasty—recognized among the elite Baronial Houses of the South since 1239—linked the family to the historic Baronies of Montagano in Molise.
 
-Signore di Monteodorisio
-Conte della Scordia
-Count Palatine of the Holy Roman Empire
-Barone di San Marzano sul Sarno
-Signore di Casalnuovo d’Alena
-Nobil Huomo di Venezia
-Signore di Piove di Sacco
-Signore di Motta San Giovanni
-Cavaliere Ereditario del Regno di Sicilia
-Nobile di Catanzaro
-== Heraldry ==
+The New World Metamorphosis
 
-His family arms include:
+Following the 1860 annexation of the South by the northern House of Savoy, the family maintained strict loyalty to the fallen Bourbon Crown. Faced with punitive real estate taxation that fractured their ancestral estates, the family chose a path of proud defiance. In the early 20th century, Pasquale De Cristofaro and his wife Nicoletta “Helen” de Florio initiated a strategic relocation to the United States, settling in Schenectady, New York.
 
-'''Molise branch''': Azure, a fess Or supporting two doves argent respectant
-'''Catania branch''': Argent, a lion rampant gules crowned Or; in chief a cross pattée sable
-'''Personal arms''': Quartered arms beneath a crowned helm with the monogram "JCN" and a noble spider
-== Public Work and Advocacy ==
+In America, the family translated their traditional instinct for leadership into community mutual aid. They became the continuous operational and financial anchors of The Abruzzese Society of Schenectady, providing a crucial safety net for immigrant factory workers at General Electric and ALCO. This century-old archive was permanently donated to the Grems-Doolittle Library at the Schenectady County Historical Society in 2016, permanently preserving the family’s civic legacy.
 
-Justin di Cristofaro supports mental health awareness and education. He is affiliated with the Ordine della Corona Ferrea and has contributed to Catholic and cultural causes privately.
+The twentieth-century stewardship culminated with Justin’s grandfather, Joseph DiCristofaro, who extended the family’s visionary leadership into the frontiers of modern science by pioneering and managing the first dedicated nuclear medicine diagnostic unit in the southern United States on November 24, 1974.
 
-LIBRO D’ORO DELLA NOBILTÀ ITALIANA Volume XXVII (1999–2000) Molise e Catania – I Signori di Casa d’Alena di Monteodorisio, di primo grado
-
-Signore Justin Narciso di Cristofaro
-
-Justin Narciso di Cristofaro is a nobleman registered in this genealogical directory of Italian nobility.
-
-He is recorded as a hereditary noble, affirming descent from the Houses of d’Alena, Soranzo dei Colli, and di Cristofaro.
-
-In the 15th century, the principality of Monteodorisio passed into the possession of the d’Aquino family, having previously been held by the Normans. In 1442, King Alfonso V of Aragon granted the fief to Giosia d’Alena. In 1462, Antonio d’Alena sided with King Ferdinand I during the Barons’ War, strengthening the family’s loyalty and recognition.
-
-Later, the d’Alena titles merged with those of other distinguished families. Simon Soranzo (+1593) was created Count Palatine of the Lateran by Emperor Maximilian II on 19 June 1568. His descendant Maria d’Alena married Francesco Soranzo dei Colli, and their son, Giovanni di Cristofaro, transmitted titles to his descendants.
-
-A certificate confirming the hereditary titles of G.D. Pal. di Molise e Catania to Justin Narciso di Cristofaro was issued on 20 December 1997, filed under Royal Law No. 178219 R.8. of the Kingdom.
-
-The di Cristofaro–Soranzo archive maintains armorial records and genealogies at the ancestral residences. Justin is a descendant of Damiano di Cristofaro and Maria Soranzo dei Colli. His grandfather passed the titles forward with declarative recognition.
-
-His Palatine arms derive from the Soranzo dei Colli line: a gold cross between red fleurs-de-lis. The later Monteodorisio arms include a silver eagle on red. Justin Narciso di Cristofaro continues to use these historically authenticated coats of arms.
+Today, Nobile Justin Narciso di Cristofaro dei Medici represents a contemporary generation of the House of De Cristofaro. An eccentric and notably private American philanthropist, he maintains a reclusive existence, preferring discretion in his personal and charitable affairs while remaining connected to the family’s centuries-old traditions.
 
 == Sources ==
 
