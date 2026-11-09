@@ -1,4 +1,4 @@
-<head>
+![alt](url)<head>
 
 google-site-verification: googlee27280ef0b7d5310.html
 
