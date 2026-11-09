@@ -140,6 +140,9 @@ https://wikimoi.com/wiki/bio/Justin_Di_Cristofaro
 
 ## Archival Notes
 
+### WikiMoi — Biographical Profile
+[Justin Narciso di Cristofaro dei Medici — WikiMoi](https://wikimoi.com/wiki/bio/Justin_Di_Cristofaro)
+
 This Wiki serves as a publicly accessible biographical and genealogical reference.
 
 
