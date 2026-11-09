@@ -132,6 +132,10 @@ https://archive.org/details/0lnc-0006
 
 https://github.com/giovanni-dalena/Justin-di-Cristofaro
 
+**WikiMoi - Internet Archive**
+
+https://wikimoi.com/wiki/bio/Justin_Di_Cristofaro
+
 ---
 
 ## Archival Notes
