@@ -1,5 +1,6 @@
+<head>
 <meta name="google-site-verification" content="oRwgI3R30ZxI5IxuRqLXfDoWtuSg2s2ncik4bZYLRSg" />
-
+<body>
 # Nobile Justin Narciso di Cristofaro dei Medici
 
 ## Biographical and Genealogical Record
